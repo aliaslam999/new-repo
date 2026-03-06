@@ -1,0 +1,12 @@
+{
+    "id": "botble/tap-payment",
+    "name": "Tap Payment Integration",
+    "namespace": "Botble\\TapPayment\\",
+    "provider": "Botble\\TapPayment\\Providers\\TapPaymentServiceProvider",
+    "author": "Botble Technologies",
+    "url": "https://botble.com",
+    "version": "1.0.0",
+    "description": "Tap Payment Gateway integration for payment processing",
+    "minimum_core_version": "7.3.0"
+}
+

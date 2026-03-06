@@ -1,0 +1,150 @@
+/* My Vehicle Header */
+.my-vehicle-header {
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.selected-vehicle-display {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.vehicle-icon {
+    font-size: 24px;
+    color: #007bff;
+}
+
+.vehicle-info {
+    flex: 1;
+    min-width: 200px;
+}
+
+.vehicle-info strong {
+    margin-right: 8px;
+}
+
+.vehicle-name {
+    color: #333;
+    font-weight: 500;
+}
+
+.vehicle-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-change-vehicle,
+.btn-remove-vehicle {
+    padding: 6px 12px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-change-vehicle:hover {
+    background: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.btn-remove-vehicle:hover {
+    background: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+.no-vehicle-display {
+    text-align: center;
+}
+
+.btn-select-vehicle {
+    padding: 12px 24px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-select-vehicle:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+
+/* Vehicle Selector Modal */
+.vehicle-selector-steps .step {
+    margin-bottom: 20px;
+}
+
+.vehicle-selector-steps .step.active {
+    display: block !important;
+}
+
+.vehicle-results {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+.vehicle-item {
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.vehicle-item:hover {
+    background: #f0f0f0;
+    border-color: #007bff;
+}
+
+.vehicle-item input[type="radio"] {
+    margin-right: 10px;
+}
+
+.vehicle-item label {
+    cursor: pointer;
+    margin: 0;
+    width: 100%;
+    display: block;
+}
+
+.vehicle-selector-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.vehicle-selector-actions .btn {
+    min-width: 100px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .selected-vehicle-display {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .vehicle-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+

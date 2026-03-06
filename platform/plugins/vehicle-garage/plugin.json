@@ -1,0 +1,12 @@
+{
+    "id": "botble/vehicle-garage",
+    "name": "Vehicle Garage",
+    "namespace": "Botble\\VehicleGarage\\",
+    "provider": "Botble\\VehicleGarage\\Providers\\VehicleGarageServiceProvider",
+    "author": "Botble Technologies",
+    "url": "https://botble.com",
+    "version": "1.0.0",
+    "description": "Vehicle selection and product fitment filtering for automotive marketplace",
+    "minimum_core_version": "7.3.0"
+}
+

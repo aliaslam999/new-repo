@@ -1,0 +1,11 @@
+{
+    "id": "botble/auto-parts-ai",
+    "name": "Auto Parts Ai",
+    "namespace": "Botble\\AutoPartsAi\\",
+    "provider": "Botble\\AutoPartsAi\\Providers\\AutoPartsAiServiceProvider",
+    "author": "Admin",
+    "url": "",
+    "version": "1.0.0",
+    "description": "AI-based enrichment and compatibility mapping for auto spare parts",
+    "minimum_core_version": "7.6.3"
+}

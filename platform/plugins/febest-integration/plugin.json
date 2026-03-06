@@ -1,0 +1,17 @@
+{
+    "id": "botble/febest-integration",
+    "name": "FEBEST Integration",
+    "namespace": "Botble\\FebestIntegration\\",
+    "provider": "Botble\\FebestIntegration\\Providers\\FebestServiceProvider",
+    "author": "Botble Technologies",
+    "url": "https://botble.com",
+    "version": "1.0.0",
+    "description": "FEBEST API v2 integration for product catalog, pricing, and inventory management",
+    "minimum_core_version": "7.3.0"
+}
+
+
+
+
+
+
